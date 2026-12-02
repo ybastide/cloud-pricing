@@ -201,7 +201,7 @@ describe('normalizeAws over the real fixture', () => {
   const rows = raw.instances.map(normalizeAws)
 
   it('returns every row', () => {
-    expect(rows).toHaveLength(1348)
+    expect(rows).toHaveLength(1391)
   })
 
   it('produces a finite number for every numeric field in every row', () => {
@@ -227,10 +227,10 @@ describe('normalizeAws over the real fixture', () => {
     expect(rows.filter((r) => r.arch !== 'arm' && r.arch !== 'x86')).toEqual([])
   })
 
-  it('finds the 42 Graviton prefixes and nothing else', () => {
+  it('finds the 47 Graviton prefixes and nothing else', () => {
     const arm = rows.filter((r) => r.arch === 'arm')
-    expect(arm).toHaveLength(412)
-    expect(new Set(arm.map((r) => r.series)).size).toBe(42)
+    expect(arm).toHaveLength(454)
+    expect(new Set(arm.map((r) => r.series)).size).toBe(47)
     expect(arm.every((r) => r.attrs.startsWith('g'))).toBe(true)
   })
 
@@ -255,7 +255,7 @@ describe('normalizeAws over the real fixture', () => {
   })
 
   it('keys uniquely on instance type', () => {
-    expect(new Set(rows.map((r) => r.type)).size).toBe(1348)
+    expect(new Set(rows.map((r) => r.type)).size).toBe(1391)
   })
 })
 
