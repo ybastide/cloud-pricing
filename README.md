@@ -34,7 +34,7 @@ body raw, producing a gzip file with a `.json` extension that `fetch` and
 
 | File | Contents |
 | --- | --- |
-| `index.json` | 1348 on-demand rows — us-east-1 / Linux only. The price data. |
+| `index.json` | 1391 on-demand rows — us-east-1 / Linux only. The price data. |
 | `spot.json` | Spot prices, 44 regions x linux/mswin. No instance specs. |
 | `locations.json` | 111 locations: display name → region code, continent. |
 | `metadata.json` | Selector vocabulary: 106 locations, 17 operating systems. |
